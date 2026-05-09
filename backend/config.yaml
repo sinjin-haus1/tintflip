@@ -1,0 +1,50 @@
+database:
+  mongo:
+    uri: "mongodb://localhost:27017/tintflip"
+    options:
+      useNewUrlParser: true
+      useUnifiedTopology: true
+
+graphql:
+  port: 4000
+  playground: true
+  debug: true
+
+jwt:
+  secret: "your-super-secret-jwt-key-change-in-production"
+  expiresIn: "7d"
+
+cloudinary:
+  cloudName: "your-cloud-name"
+  apiKey: "your-api-key"
+  apiSecret: "your-api-secret"
+  folder: "tintflip"
+
+ffmpeg:
+  outputDir: "./output"
+  tempDir: "./temp"
+  musicDir: "./assets/music"
+
+tts:
+  provider: "elevenlabs"
+  apiKey: "your-elevenlabs-api-key"
+  voiceId: "your-voice-id"
+
+social:
+  tiktok:
+    clientKey: "your-tiktok-client-key"
+    clientSecret: "your-tiktok-client-secret"
+    redirectUri: "http://localhost:4000/auth/tiktok/callback"
+  instagram:
+    clientId: "your-instagram-client-id"
+    clientSecret: "your-instagram-client-secret"
+    redirectUri: "http://localhost:4000/auth/instagram/callback"
+  youtube:
+    clientId: "your-youtube-client-id"
+    clientSecret: "your-youtube-client-secret"
+    redirectUri: "http://localhost:4000/auth/youtube/callback"
+
+app:
+  host: "0.0.0.0"
+  port: 4000
+  frontendUrl: "http://localhost:3000"
